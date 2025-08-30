@@ -1,0 +1,5 @@
+com\stringprocessor\StringProcessorStrategy.class
+com\stringprocessor\ReplaceWithPreviousCharacterStrategy.class
+com\stringprocessor\RemoveConsecutiveDuplicatesStrategy.class
+com\stringprocessor\Main.class
+com\stringprocessor\StringProcessor.class

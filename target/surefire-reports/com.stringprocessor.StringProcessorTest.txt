@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------
+Test set: com.stringprocessor.StringProcessorTest
+-------------------------------------------------------------------------------
+Tests run: 29, Failures: 5, Errors: 0, Skipped: 0, Time elapsed: 0.252 s <<< FAILURE! - in com.stringprocessor.StringProcessorTest
+com.stringprocessor.StringProcessorTest.testStage1ComplexCase  Time elapsed: 0.006 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <aabbeeffgg> but was: <aabbddeeffgg>
+	at com.stringprocessor.StringProcessorTest.testStage1ComplexCase(StringProcessorTest.java:71)
+
+com.stringprocessor.StringProcessorTest.testStage2ComplexCase  Time elapsed: 0.001 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <a> but was: <ab>
+	at com.stringprocessor.StringProcessorTest.testStage2ComplexCase(StringProcessorTest.java:142)
+
+com.stringprocessor.StringProcessorTest.testStage2Parameterized(String, String)[4]  Time elapsed: 0.003 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <null> but was: <>
+	at com.stringprocessor.StringProcessorTest.testStage2Parameterized(StringProcessorTest.java:191)
+
+com.stringprocessor.StringProcessorTest.testStage2Parameterized(String, String)[5]  Time elapsed: 0.001 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <c> but was: <ca>
+	at com.stringprocessor.StringProcessorTest.testStage2Parameterized(StringProcessorTest.java:191)
+
+com.stringprocessor.StringProcessorTest.testStage1Parameterized(String, String)[2]  Time elapsed: 0.002 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <null> but was: <>
+	at com.stringprocessor.StringProcessorTest.testStage1Parameterized(StringProcessorTest.java:177)
+
